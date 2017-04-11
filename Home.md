@@ -20,4 +20,4 @@ Inside:
 Micro USB to charge the battery:
 ![Battery charger](https://github.com/mobile1science/ESP8266PIR/blob/Alfa-version/20170411_162734.jpg)
 
-
+The first version of the software supports deepsleep to save battery power and send only possitive pir statusses to the Domoticz server. Besides that, it minimal sends every 40 minutes a "here I am" signal to the server, to let it know that the battery is still alive.
