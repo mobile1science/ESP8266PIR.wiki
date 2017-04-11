@@ -21,3 +21,6 @@ Micro USB to charge the battery:
 ![Battery charger](https://github.com/mobile1science/ESP8266PIR/blob/Alfa-version/20170411_162734.jpg)
 
 The first version of the software supports deepsleep to save battery power and send only possitive pir statusses to the Domoticz server. Besides that, it minimal sends every 40 minutes a "here I am" signal to the server, to let it know that the battery is still alive.
+
+## What comes next
+To save even more battery power, the next thing to think about is to let the esp sleep even more. In this prototype is sleeps 10 seconds, wakes up, send a 'motion detection' if necessary and sleeps for 10 seconds again. The next version is checking the Domoticz server for the arm status. If the system is not armed, than the esp can sleep for minutes, saving a lot of energy. When the system is armed, than the esp wakes up again every 10 seconds.
